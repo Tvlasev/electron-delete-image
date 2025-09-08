@@ -1,26 +1,32 @@
+//const path = require("node:path"); 
+import path from "node:path";
 import { app, BrowserWindow } from "electron/main";
 
 const createWindow = () => {
+  const __dirname = path.resolve();
   const mainWindow = new BrowserWindow({
     width: 800,
-    height: 600
+    height: 600,
+    webPreferences: {
+      preload: path.join(__dirname, "preload.js")
+    }
   })
 
-  mainWindow.loadFile('index.html');
+  mainWindow.loadFile("index.html");
 };
 
 app.whenReady().then(() => {
   createWindow();
 
-  app.on('activate', () => {
+  app.on("activate", () => {
     if (BrowserWindow.getAllWindows().length === 0) {
       createWindow();
     }
   });
 });
 
-app.on('window-all-closed', () => {
-  if (process.platform !== 'darwin') {
+app.on("window-all-closed", () => {
+  if (process.platform !== "darwin") {
     app.quit();
   }
 });
