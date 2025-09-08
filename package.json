@@ -4,6 +4,7 @@
   "description": "Simple Electron App that can select and delete images from file system",
   "main": "main.js",
   "scripts": {
+    "start": "electron .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Todor Vlasev",
