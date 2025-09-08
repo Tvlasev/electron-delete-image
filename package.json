@@ -7,7 +7,6 @@
     "start": "electron .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "type": "module",
   "author": "Todor Vlasev",
   "license": "ISC",
   "devDependencies": {
