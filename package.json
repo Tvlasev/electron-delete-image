@@ -1,0 +1,14 @@
+{
+  "name": "electron-delete-image-app",
+  "version": "1.0.0",
+  "description": "Simple Electron App that can select and delete images from file system",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Todor Vlasev",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^38.0.0"
+  }
+}
